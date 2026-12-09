@@ -17,8 +17,7 @@ double multiplizieren(double a, double b) {
 
 // Branch: dividieren
 double dividieren(double a, double b) {
-    printf("Dividieren ist noch nicht eingebaut!\n");
-    return a;
+    return a / b;
 }
 
 // Branch: exponent
