@@ -44,8 +44,10 @@ double wurzel(double a) {
 
 // Branch: fakultaet
 double fakultaet(double a) {
-    printf("Fakultaet ist noch nicht eingebaut!\n");
-    return a;
+    int n = (int)a;
+    double r = 1;
+    for (int i = 2; i <= n; i++) r *= i;
+    return r;
 }
 
 // Grund Calc
