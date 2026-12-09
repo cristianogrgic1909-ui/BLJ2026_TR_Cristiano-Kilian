@@ -1,0 +1,3 @@
+# CLion-Einstellungen und Build-Ordner nicht hochladen
+.idea/
+cmake-build-*/
