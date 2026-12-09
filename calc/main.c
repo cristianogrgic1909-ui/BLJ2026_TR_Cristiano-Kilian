@@ -12,8 +12,7 @@ double subtrahieren(double a, double b) {
 
 // Branch: multiplizieren
 double multiplizieren(double a, double b) {
-    printf("Multiplizieren ist noch nicht eingebaut!\n");
-    return a;
+    return a * b;
 }
 
 // Branch: dividieren
