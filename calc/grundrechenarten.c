@@ -1,5 +1,3 @@
-#include "rechner.h"
-
 double summieren(double a, double b) {
     return a + b;
 }

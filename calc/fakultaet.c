@@ -1,5 +1,3 @@
-#include "rechner.h"
-
 double fakultaet(double a) {
     int n = (int)a;
     double r = 1;

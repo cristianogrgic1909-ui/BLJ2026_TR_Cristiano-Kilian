@@ -1,5 +1,13 @@
 #include <stdio.h>
-#include "rechner.h"
+
+// Funktionen aus den anderen Dateien
+double summieren(double a, double b);
+double subtrahieren(double a, double b);
+double multiplizieren(double a, double b);
+double dividieren(double a, double b);
+double exponent(double a, double b);
+double wurzel(double a);
+double fakultaet(double a);
 
 // Grund Calc
 // Liest z.B. "3 + 2 + 4 =" und rechnet von links nach rechts.

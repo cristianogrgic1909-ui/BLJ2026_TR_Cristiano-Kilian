@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include "rechner.h"
 
 double exponent(double a, double b) {
     printf("Exponent ist noch nicht eingebaut!\n");
