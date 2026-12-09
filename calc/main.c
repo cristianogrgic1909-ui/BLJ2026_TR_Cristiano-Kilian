@@ -7,8 +7,7 @@ double summieren(double a, double b) {
 
 // Branch: subtrahieren
 double subtrahieren(double a, double b) {
-    printf("Subtrahieren ist noch nicht eingebaut!\n");
-    return a;
+    return a - b;
 }
 
 // Branch: multiplizieren
