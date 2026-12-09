@@ -3,4 +3,5 @@ project(calc C)
 
 set(CMAKE_C_STANDARD 11)
 
-add_executable(calc main.c)
+add_executable(calc main.c
+        schere_stein_papier.c)
