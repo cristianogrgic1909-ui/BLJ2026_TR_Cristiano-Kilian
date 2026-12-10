@@ -15,16 +15,17 @@ void spielen();
 // Grund Calc
 // Liest z.B. "3 + 2 + 4 =" und rechnet von links nach rechts.
 int main() {
-    double ergebnis;
+    double summe = 0;
+    double term;
+    char vorzeichen = '+';
     double zahl;
     char op;
-    srand(time(NULL));
 
     printf("Rechnung eingeben und mit = beenden\n");
-    printf("Rechenarten: + - * / ^   w = Wurzel   ! = Fakultaet  g = Schere Stein Papier\n");
-    printf("Beispiel: 3 + 2 + 4 =\n");
+    printf("Rechenarten: + - * / ^   w = Wurzel   ! = Fakultaet\n");
+    printf("Beispiel: 3 + 2 * 4 =\n");
 
-    scanf("%lf", &ergebnis);
+    scanf("%lf", &term);
 
     while (1) {
         scanf(" %c", &op);
@@ -32,24 +33,26 @@ int main() {
         if (op == '=') {
             break;
         } else if (op == 'w') {
-            ergebnis = wurzel(ergebnis);
+            term = wurzel(term);
         } else if (op == '!') {
-            ergebnis = fakultaet(ergebnis);
-        } else if (op == 'g') {
-            spielen();
+            term = fakultaet(term);
         } else {
             scanf("%lf", &zahl);
 
-            if (op == '+') {
-                ergebnis = summieren(ergebnis, zahl);
-            } else if (op == '-') {
-                ergebnis = subtrahieren(ergebnis, zahl);
+            if (op == '+' || op == '-') {
+                if (vorzeichen == '+') {
+                    summe = summieren(summe, term);
+                } else {
+                    summe = subtrahieren(summe, term);
+                }
+                vorzeichen = op;
+                term = zahl;
             } else if (op == '*') {
-                ergebnis = multiplizieren(ergebnis, zahl);
+                term = multiplizieren(term, zahl);
             } else if (op == '/') {
-                ergebnis = dividieren(ergebnis, zahl);
+                term = dividieren(term, zahl);
             } else if (op == '^') {
-                ergebnis = exponent(ergebnis, zahl);
+                term = exponent(term, zahl);
             } else {
                 printf("Unbekannte Rechenart: %c\n", op);
                 return 0;
@@ -57,6 +60,13 @@ int main() {
         }
     }
 
-    printf("Ergebnis: %g\n", ergebnis);
+    // den letzten term noch dazurechnen
+    if (vorzeichen == '+') {
+        summe = summieren(summe, term);
+    } else {
+        summe = subtrahieren(summe, term);
+    }
+
+    printf("Ergebnis: %g\n", summe);
     return 0;
 }
