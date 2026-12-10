@@ -36,6 +36,8 @@ int main() {
             term = wurzel(term);
         } else if (op == '!') {
             term = fakultaet(term);
+        } else if (op == 'g') {
+            spielen();
         } else {
             scanf("%lf", &zahl);
 
