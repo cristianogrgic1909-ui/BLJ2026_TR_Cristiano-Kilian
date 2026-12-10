@@ -1,8 +1,22 @@
 #include <stdio.h>
 
 double exponent(double a, double b) {
-    printf("Exponent ist noch nicht eingebaut!\n");
-    return a;
+    int basis, exponent;
+    long ergebnis = 1;
+
+    printf("Basis: ");
+    scanf("%d", &basis);
+    printf("Exponent: ");
+    scanf("%d", &exponent);
+
+    for (int i = 0; i < exponent; i++) {
+        ergebnis = ergebnis * basis;
+    }
+
+    printf("Ergebnis: %ld\n", ergebnis);
+    return 0;
+
+
 }
 
 double wurzel(double a) {
