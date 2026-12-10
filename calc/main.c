@@ -22,7 +22,7 @@ int main() {
     char op;
 
     printf("Rechnung eingeben und mit = beenden\n");
-    printf("Rechenarten: + - * / ^   w = Wurzel   ! = Fakultaet\n");
+    printf("Rechenarten: + - * / ^   w = Wurzel   ! = Fakultaet g = Schere Stein Papier\n");
     printf("Beispiel: 3 + 2 * 4 =\n");
 
     scanf("%lf", &term);
