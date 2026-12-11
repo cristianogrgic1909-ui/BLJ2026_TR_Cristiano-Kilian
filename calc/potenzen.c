@@ -17,9 +17,7 @@ double exponent(double a, double b) {
         ergebnis = ergebnis * a;
     }
 
-    if (b < 0) {
-        ergebnis = 1 / ergebnis;
-    }
+  
 
     return ergebnis;
 }
