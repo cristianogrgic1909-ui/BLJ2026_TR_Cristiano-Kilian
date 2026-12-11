@@ -1,22 +1,27 @@
 #include <stdio.h>
 
 double exponent(double a, double b) {
-    int basis, exponent;
-    long ergebnis = 1;
-
-    printf("Basis: ");
-    scanf("%d", &basis);
-    printf("Exponent: ");
-    scanf("%d", &exponent);
-
-    for (int i = 0; i < exponent; i++) {
-        ergebnis = ergebnis * basis;
+    if (b != (int)b) {
+        printf("Fehler: Exponent muss eine ganze Zahl sein!\n");
+        return a;
     }
 
-    printf("Ergebnis: %ld\n", ergebnis);
-    return 0;
+    double ergebnis = 1;
+    int n = (int)b;
 
+    if (n < 0) {
+        n = -n;
+    }
 
+    for (int i = 0; i < n; i++) {
+        ergebnis = ergebnis * a;
+    }
+
+    if (b < 0) {
+        ergebnis = 1 / ergebnis;
+    }
+
+    return ergebnis;
 }
 
 double wurzel(double a) {
